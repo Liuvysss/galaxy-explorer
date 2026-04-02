@@ -72,31 +72,3 @@ on clean architecture, modular design, and predictable state updates.
 
 1. Open index.html in a browser
     Or use a local development server (e.g., Live Server)
-
----
-
-## File Structure
-galaxy-explorer/
-├── assets/
-│   ├── css/
-│   │   ├── styles.css      # Core application styles
-│   │   └── tokens.css      # Design tokens (colors, spacing, etc.)
-├── js/
-│   ├── api/
-│   │   └── swapiService.js # API communication logic
-│   ├── events/
-│   │   ├── handlers.js     # Main event handling logic
-│   │   └── search.js       # Search-specific logic
-│   ├── state/
-│   │   └── store.js        # Centralized state management
-│   ├── ui/
-│   │   ├── renderDetail.js # Detail view rendering
-│   │   ├── renderList.js   # List and pagination rendering
-│   │   └── renderStatus.js # Loading/Error state rendering
-│   ├── utils/
-│   │   ├── dom.js          # DOM manipulation helpers
-│   │   ├── formatters.js   # Data formatting utilities
-│   │   └── starfield.js    # Canvas starfield animation
-│   └── app.js              # Application entry point
-├── index.html              # Main HTML structure
-└── README.md               # Project documentation
